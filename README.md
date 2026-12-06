@@ -2,6 +2,18 @@
 
 An unofficial Android launcher and dual-screen companion for the Steam release of Five Nights at Freddy's 3. It runs **your own copy** of the game, unmodified, through a bundled Wine and Box64 runtime based on [Winlator](https://github.com/brunodev85/winlator-app). The APK contains no game files.
 
+<div align="center">
+
+[![Stars](https://img.shields.io/github/stars/Maddex712/fnaf3-redone?style=flat-square&label=Stars&logo=github)](https://github.com/Maddex712/fnaf3-redone/stargazers)
+[![Downloads](https://img.shields.io/github/downloads/Maddex712/fnaf3-redone/total?style=flat-square&label=Downloads&color=brightgreen)](https://github.com/Maddex712/fnaf3-redone/releases)
+[![Latest release](https://img.shields.io/github/v/release/Maddex712/fnaf3-redone?style=flat-square&label=Release)](https://github.com/Maddex712/fnaf3-redone/releases/latest)
+
+[![Download APK](https://img.shields.io/badge/Download-APK-008CFF?style=for-the-badge)](https://github.com/Maddex712/fnaf3-redone/releases/latest)
+[![WiiDS Discord](https://img.shields.io/badge/WiiDS%20Discord-Join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/vTEKP8wpQm)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Maddex712-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/maddex712)
+
+</div>
+
 ![Redone title menu with New Game, Night 2, Arcade, Achievements, Desk Shop, Settings and Exit](docs/images/title.png)
 
 ## What you need
