@@ -1,6 +1,6 @@
 # FNaF 3 Redone for Android and AYN Thor
 
-An unofficial Android launcher and dual-screen companion for the Steam release of Five Nights at Freddy's 3. It runs **your own copy** of the game, unmodified, through a bundled Wine and Box64 runtime based on [Winlator](https://github.com/brunodev85/winlator-app). The APK contains no game files.
+Keep the office on the top screen and switch between Cameras and Maintenance on the lower touchscreen. FNaF 3 Redone runs your own Steam copy of Five Nights at Freddy’s 3 on Android. The APK contains no game files.
 
 <div align="center">
 
@@ -18,15 +18,15 @@ An unofficial Android launcher and dual-screen companion for the Steam release o
 
 ## What you need
 
-- An ARM64 Android device running Android 8 or newer. Built and tested on the AYN Thor; other devices use a single-screen layout.
+- An ARM64 device running Android 8 or newer. The AYN Thor supports two screens. Other devices use one screen.
 - Your own Steam copy of Five Nights at Freddy's 3, **build 1892839**. The app checks the file's size and SHA-256 and rejects any other build.
 
 ## Install
 
-1. Download `FNaF3-Redone-Thor-1.1.1.apk` from [Releases](../../releases) and install it.
+1. Download the [FNaF 3 Redone APK](https://github.com/Maddex712/fnaf3-redone/releases/latest) and install it.
 2. Copy `FiveNightsatFreddys3.exe` from your Steam install to the device.
 3. Open the app, choose **Import Steam file**, and select the executable. It is verified and copied into the app.
-4. Choose **Play**. The first launch unpacks the runtime once, behind the title.
+4. Choose **Play**. The first launch takes longer while the app finishes setup.
 
 ![First-launch setup screen asking for the Steam executable](docs/images/setup.png)
 
@@ -34,15 +34,14 @@ Updating from 1.1.0 or 1.0 keeps your saves, points and unlocks.
 
 ## How it plays
 
-- **One title.** Like FNaF 1 and 2 Redone, the app opens straight onto the title: New Game, the saved night, Arcade, Achievements, Desk Shop, Settings and Exit. Choosing a night starts it directly.
-- **Lower screen.** The Fazbear Shift Manager between nights shows shifts, records, arcade practice and the desk shop. During a night the Security Desk takes over, with Cameras and Maintenance as large controls. Both use interface art read from your imported executable at runtime.
-- **Dual screen.** The office sits above and the cameras below by default. Opening the cameras or maintenance turns the office toward them on the top screen, and the panel drops onto the lower screen. Settings can swap the screens or use a single screen.
-- **60 fps.** The game draws through DXVK (Direct3D 9 to Vulkan) and runs at 60 fps on the Thor. Settings, Renderer switches back to WineD3D, which runs at about 30.
-- **Arcade practice.** All six minigames, each on its own save, with guides hidden until you open them.
+- **During a night**, tap Cameras or Maintenance on the Security Desk. The office turns toward the selected panel above while its controls open below. Swap displays or switch to one screen in Settings.
+- **Between nights**, use the Fazbear Shift Manager to choose a night, check records or visit the Desk Shop.
+- **Arcade practice** gives each of the six minigames its own save. Press **Y** to open a guide.
+- **Renderer** in Settings lets you choose DXVK for 60 fps on the Thor or WineD3D for about 30 fps.
 
 ## Screenshots
 
-The lower screen between nights, in the Fazbear Shift Manager:
+The Fazbear Shift Manager between nights.
 
 | Arcade practice | Personnel record |
 |---|---|
@@ -52,17 +51,17 @@ The lower screen between nights, in the Fazbear Shift Manager:
 |---|---|
 | ![Desk shop showing the pocket moth on the desk](docs/images/desk-shop.png) | ![Settings for display, screen order, picture, renderer and controller](docs/images/shift-manager-options.png) |
 
-Arcade practice runs each minigame on its own save. The guide stays hidden until you press Y, and hold-to-move keys appear on the lower screen while a minigame plays:
+Arcade movement controls appear on the lower screen.
 
 | Practice session | Minigame controls |
 |---|---|
 | ![Arcade practice page for BB's Air Adventure](docs/images/arcade-practice-session.png) | ![Four large arrow keys for minigame movement](docs/images/arcade-controls.png) |
 
-START pauses any night:
+Press **Start** to pause.
 
 ![Pause menu with Exit game, Keep playing and Quit to title](docs/images/pause-menu.png)
 
-The licence page under Settings lists every bundled runtime component:
+Open **Settings → Open-source licenses** for the component list.
 
 ![Open-source licenses page](docs/images/licenses.png)
 
@@ -83,15 +82,7 @@ The licence page under Settings lists every bundled runtime component:
 
 All bindings can be changed under Settings, Controller mappings.
 
-## Build
-
-```
-./gradlew :app:assemblePrivatePreview
-```
-
-The `privatePreview` build type is non-debuggable and signed with the local debug key. Updates must be signed with the same key as the installed copy.
-
-The display bridge, the `d3d9.dll` the app installs next to the game, is built from [display-bridge](display-bridge).
+[Build from source](docs/BUILD.md)
 
 ## Licence
 
